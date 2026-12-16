@@ -90,3 +90,7 @@ footer {
   .deux-colonnes { grid-template-columns: 1fr; }
   nav a { padding: 10px 12px; }
 }
+body {
+  /* background-color : #F5F0E8 ; /* beige clair */
+  color : #222222
+}
